@@ -1,13 +1,19 @@
 {
   "name": "window",
   "repository": "https://github.com/chunkzero/window",
-  "description": "Compiles UIs into resource-pack assets and Kotlin bindings. Source commit: ef78d1548f2c7c36671e38fb719cd857b334dd1b",
+  "description": "Compiles UIs into resource-pack assets and Kotlin bindings. Source commit: aa15d2be9ae0584d5f0d010a2b0a8c5b4d7ec09d",
   "versions": [
     {
       "version": "0.1.0-alpha.0",
       "url": "https://github.com/chunkzero/window/releases/download/v0.1.0-alpha.0/window-0.1.0-alpha.0.rpp.tgz",
       "sha256": "86385795f3de8995bff9409e3837c1ef772ff3edac19250938772ef0235a333b",
       "rpp": ">=0.1.0-alpha.0"
+    },
+    {
+      "version": "0.1.0-alpha.1",
+      "url": "https://github.com/chunkzero/window/releases/download/v0.1.0-alpha.1/window-0.1.0-alpha.1.rpp.tgz",
+      "sha256": "dedc09901a50c3dd35dcff3aa6ab1ebec19a5b488fa028e6da1733f7e5da67ee",
+      "rpp": ">=0.1.0-alpha.1"
     },
     {
       "version": "0.1.0-nightly.20261002.g67305fc8e4c3",
